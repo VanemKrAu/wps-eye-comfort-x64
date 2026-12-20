@@ -1,0 +1,37 @@
+{
+  "protocol": 4,
+  "wps_version": "12.1.0.26885",
+  "machine": "x64",
+  "agent_sha256": "5ca15b0d2e07df046adf1823afc14c05c00cc9be6a7336b8014a99e6e54c52b5",
+  "common_dlls": [
+    "kshell.dll",
+    "ksolite.dll",
+    "kprometheus.dll",
+    "kso.dll",
+    "Qt5CoreKso.dll",
+    "Qt5GuiKso.dll",
+    "Qt5WidgetsKso.dll"
+  ],
+  "writer_dlls": [
+    "wpsmain.dll"
+  ],
+  "host_exes": [
+    "wps.exe",
+    "wpp.exe",
+    "et.exe"
+  ],
+  "wps_files": {
+    "wps.exe": "74b3df927d0e04663747f16454a7d09308816af3bf0e30b4d0b1a62b42d57b82",
+    "wpp.exe": "78b7f222c7af3c2446dfe7f42c56da737602fba9bccd56a963c919877ea57cf4",
+    "et.exe": "325207070c1c917863a14b2167a63920a4612bc7b7e9cd844b86c8ef5572742f",
+    "wpsmain.dll": "cf6fc4095c27a66575d519d8ed3a984e4a5d6d530e2222406ff27d2fc3a446c5",
+    "kshell.dll": "0695f2047ff33502f6316b48415eba765d83910b4905543bb1865ea231dc3c41",
+    "ksolite.dll": "372223da51fd6da249b16b4faba7269e4940dcba47c3182269d071f548d4b3aa",
+    "kprometheus.dll": "ad504f4402e4d6a52133924f02c6dd7bb6d745a6babebedbd0f0632fc02adf4d",
+    "kso.dll": "0dfcbc55ca776d25a1f62a9996d7a1a0fabe7e6c7fc51c48bbc8e17db93e2332",
+    "Qt5CoreKso.dll": "c6e57cb00ab0d5b4729386fe3f2687b7a472ad2ad18cf2f9b7036a5bff2596f9",
+    "Qt5GuiKso.dll": "1ae4930fa59d47305c9f121313b3c1161d340372c60fc14b8c40e52d01316645",
+    "Qt5WidgetsKso.dll": "1d99d5ce9dc680bd59a848425319457dab3fc2b7a6b26c28c40672bfa1df6963",
+    "etmain.dll": "4425147105123cea7ef950d029124412fc98dc8628d0aaaa15acfd048463e0f4"
+  }
+}

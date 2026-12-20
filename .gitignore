@@ -1,0 +1,33 @@
+# Rust / Cargo build outputs
+wps-eye-rust/target/
+**/target/
+wps-eye-rust/.cargo/config.toml
+
+# Native build intermediates
+native/v3/obj-x64/
+**/obj-x64/
+**/*.obj
+**/*.res
+**/*.pdb
+**/*.exp
+**/*.lib
+
+# Python / OS temporary files
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs, backups and local runtime backups
+*.log
+*.bak
+*.bak*
+backups/
+
+# Local agent / tool state
+.agent_tmp/
+.commandcode/
+
+# Built executables (distribute via GitHub Releases instead of committing)
+*.exe
