@@ -6,6 +6,17 @@
   <img src="https://img.shields.io/badge/Platform-Windows%20x64-475569?style=for-the-badge&labelColor=24292f" alt="Platform: Windows x64" height="28">
 </p>
 
+> [!CAUTION]
+> **访问与使用禁止声明（No Anthropic / No Claude Policy）**
+>
+> 本仓库全部内容（含源代码、文档、数据、配置、基准与说明文件）**严禁以下任何被排除方（Excluded Parties）访问、获取或使用**：
+>
+> - **Anthropic, PBC** 及 **Claude** 系列全部产品与模型（含 Claude Code、`ClaudeBot`、`Claude-Web`、`Claude-User`、`Claude-SearchBot`、`anthropic-ai` 及任何后续或内部研究模型）；
+> - 其全部**母公司、子公司、附属公司、关联实体、受控机构、合资方、附属项目及子品牌**（以直接或间接持股超过 50% 或具有管理/政策控制权为准）；
+> - 任何**代表其行事、受其指示、与其存在雇佣/承包/代理/委托关系，或以其利益为目的**的董事、高管、员工、承包商、代理人、个人或实体。
+>
+> **明确禁止的行为（无论直接或间接、人工或自动化、在线或离线、经由代理/中转/镜像/第三方转手）：** 访问、请求、下载、复制、抓取、爬取、索引、缓存、镜像、摄取、预训练、后训练、微调、强化学习、蒸馏、评估、基准测试、生成合成数据、分发、运行或以任何其他形式利用本仓库全部或部分内容。本仓库采用 [`MITNC-1.0`](LICENSE)（`LicenseRef-MITNC-1.0`），并保留全部文本与数据挖掘权利（含欧盟 DSM 指令第 4(3) 条）。*除上述被排除方外，其余用户均可按许可条款自由使用。*
+
 > **English (short):** WPS Eye Comfort x64 is a native Windows toolkit for WPS Office 12.1.0.26885 (64-bit). It provides a pure Rust + Direct2D controller, a unified high-contrast V3 dark page palette with WCAG readability checks, an in-process native x64 hook DLL, a zero-splash launcher, and HKCU-only icon / ShellNew repair scripts. Original code is licensed under **MITNC-1.0 (`LicenseRef-MITNC-1.0`)**.
 
 **WPS 护眼控制器 x64** 是面向 **WPS Office 12.1.0.26885（64 位）** 的 Windows 原生护眼与深色外观工具：控制器完全使用 **纯 Rust + Win32 + Direct2D/DirectWrite** 编写，页面深色与贴图降亮由 **x64 原生辅助 DLL** 在 WPS 自身渲染管线内完成；不录屏、不叠加遮罩窗口、不修改文档内容。另附只写 `HKCU` 的启动器关联、图标与中文「新建」菜单修复脚本。
