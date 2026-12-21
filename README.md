@@ -1,6 +1,7 @@
 # WPS Eye Comfort x64（WPS 护眼控制器）
 
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 > **English (short):** WPS Eye Comfort x64 is a native Windows toolkit for WPS Office 12.1.0.26885 (64-bit). It provides a pure Rust + Direct2D controller, a unified high-contrast V3 dark page palette with WCAG readability checks, an in-process native x64 hook DLL, a zero-splash launcher, and HKCU-only icon / ShellNew repair scripts. Original code is licensed under **MITNC-1.0 (`LicenseRef-MITNC-1.0`)**.
 
